@@ -9,7 +9,7 @@ const SobreMim = () => {
     fotoCapa={fotoCapa}
     titulo="Sobre mim"
     >
-        <h3 className={styles.subtitulo}>Olá, eu sou Gabriel!</h3>
+        <h3 className={styles.subtitulo}>Olá, eu sou a Lindsay!</h3>
 
         <img src={minhaFoto} alt="Minha foto" className={styles.fotoSobreMim} />
         <p className={styles.paragrafo}>
